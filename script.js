@@ -8,7 +8,7 @@ document.addEventListener('DOMContentLoaded', function() {
     const descriptionDisplay = document.getElementById('description');
     const errorMessage = document.getElementById('error-message');
     
-    const API_KEY = "b35eb77b6427f5b4dc2b63c27e49ae12";
+    const API_KEY = "xyz";
     getWeatheeBtn.addEventListener('click', async () => {
         const city = cityInput.value.trim();
         if (city === '') return ;
